@@ -1,0 +1,208 @@
+{
+  "source": "Betriebskostenverordnung (BetrKV) § 1, § 2; HeizkostenV",
+  "default_keys": [
+    "wohnflaeche",
+    "personen",
+    "einheiten",
+    "verbrauch",
+    "mea",
+    "direkt"
+  ],
+  "allocable_categories": [
+    {
+      "nr": 1,
+      "key": "grundsteuer",
+      "name": "Grundsteuer",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    },
+    {
+      "nr": 2,
+      "key": "wasser",
+      "name": "Wasserversorgung",
+      "default_key": "verbrauch",
+      "heizkostenv": false
+    },
+    {
+      "nr": 3,
+      "key": "abwasser",
+      "name": "Entwässerung / Abwasser",
+      "default_key": "verbrauch",
+      "heizkostenv": false
+    },
+    {
+      "nr": 4,
+      "key": "heizung",
+      "name": "Heizung",
+      "default_key": "verbrauch",
+      "heizkostenv": true
+    },
+    {
+      "nr": 5,
+      "key": "warmwasser",
+      "name": "Warmwasserversorgung",
+      "default_key": "verbrauch",
+      "heizkostenv": true
+    },
+    {
+      "nr": 6,
+      "key": "verbunden",
+      "name": "Verbundene Heizungs- und Warmwasseranlagen",
+      "default_key": "verbrauch",
+      "heizkostenv": true
+    },
+    {
+      "nr": 7,
+      "key": "aufzug",
+      "name": "Aufzug",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    },
+    {
+      "nr": 8,
+      "key": "strassenreinigung_muell",
+      "name": "Straßenreinigung und Müllbeseitigung",
+      "default_key": "personen",
+      "heizkostenv": false
+    },
+    {
+      "nr": 9,
+      "key": "hausreinigung",
+      "name": "Gebäudereinigung und Ungezieferbekämpfung",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    },
+    {
+      "nr": 10,
+      "key": "gartenpflege",
+      "name": "Gartenpflege",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    },
+    {
+      "nr": 11,
+      "key": "allgemeinstrom",
+      "name": "Beleuchtung / Allgemeinstrom",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    },
+    {
+      "nr": 12,
+      "key": "schornsteinfeger",
+      "name": "Schornsteinreinigung",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    },
+    {
+      "nr": 13,
+      "key": "versicherung",
+      "name": "Sach- und Haftpflichtversicherung",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    },
+    {
+      "nr": 14,
+      "key": "hausmeister",
+      "name": "Hauswart / Hausmeister",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    },
+    {
+      "nr": 15,
+      "key": "antenne_kabel",
+      "name": "Gemeinschaftsantenne / Breitbandnetz (TKG-Änderung 07/2024 beachten)",
+      "default_key": "einheiten",
+      "heizkostenv": false
+    },
+    {
+      "nr": 16,
+      "key": "waeschepflege",
+      "name": "Einrichtungen für die Wäschepflege",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    },
+    {
+      "nr": 17,
+      "key": "sonstige",
+      "name": "Sonstige Betriebskosten (mietvertraglich zu benennen)",
+      "default_key": "wohnflaeche",
+      "heizkostenv": false
+    }
+  ],
+  "non_allocable_keywords": [
+    {
+      "keyword": "verwaltung",
+      "reason": "Verwaltungskosten sind nicht umlagefähig (§ 1 Abs. 2 Nr. 1 BetrKV)."
+    },
+    {
+      "keyword": "instandhalt",
+      "reason": "Instandhaltung trägt der Vermieter (§ 1 Abs. 2 Nr. 2 BetrKV)."
+    },
+    {
+      "keyword": "instandsetz",
+      "reason": "Instandsetzung trägt der Vermieter (§ 1 Abs. 2 Nr. 2 BetrKV)."
+    },
+    {
+      "keyword": "reparatur",
+      "reason": "Reparaturen zählen zur Instandhaltung und sind nicht umlagefähig."
+    },
+    {
+      "keyword": "rücklage",
+      "reason": "Instandhaltungsrücklagen sind nicht umlagefähig."
+    },
+    {
+      "keyword": "ruecklage",
+      "reason": "Instandhaltungsrücklagen sind nicht umlagefähig."
+    },
+    {
+      "keyword": "kontoführ",
+      "reason": "Kontoführungs- und Bankgebühren sind Verwaltungskosten."
+    },
+    {
+      "keyword": "bankgebühr",
+      "reason": "Kontoführungs- und Bankgebühren sind Verwaltungskosten."
+    },
+    {
+      "keyword": "leerstand",
+      "reason": "Leerstandskosten trägt der Vermieter (§ 556 BGB)."
+    },
+    {
+      "keyword": "mietausfall",
+      "reason": "Mietausfall ist nicht auf Mieter umlagefähig."
+    },
+    {
+      "keyword": "anwalt",
+      "reason": "Rechtsverfolgungskosten sind nicht umlagefähig."
+    },
+    {
+      "keyword": "gericht",
+      "reason": "Gerichtskosten sind nicht umlagefähig."
+    },
+    {
+      "keyword": "mahngebühr",
+      "reason": "Mahngebühren sind keine Betriebskosten."
+    },
+    {
+      "keyword": "sanier",
+      "reason": "Sanierungskosten sind Instandsetzung oder Modernisierung, keine Betriebskosten."
+    },
+    {
+      "keyword": "modernisier",
+      "reason": "Modernisierungskosten gehören nicht in die Betriebskostenabrechnung (§ 559 BGB)."
+    },
+    {
+      "keyword": "zwischenablesung",
+      "reason": "Zwischenablesekosten beim Nutzerwechsel sind grundsätzlich Verwaltungskosten (BGH VIII ZR 19/07)."
+    }
+  ],
+  "review_keywords": [
+    {
+      "keyword": "maler",
+      "reason": "Instandhaltung ist nicht umlagefähig; laufende Pflege/Wartung kann umlagefähig sein – prüfen."
+    },
+    {
+      "keyword": "erneuerung",
+      "reason": "Instandhaltung ist nicht umlagefähig; laufende Wartung kann umlagefähig sein – prüfen."
+    }
+  ]
+}
