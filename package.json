@@ -1,0 +1,42 @@
+{
+  "name": "betrkv-catalog",
+  "version": "1.0.0",
+  "description": "Machine-readable catalog of all 17 German operating cost categories (§ 2 BetrKV) and non-allocable cost classifier (§ 1 Abs. 2 BetrKV).",
+  "type": "module",
+  "main": "./betrkv.mjs",
+  "exports": {
+    ".": "./betrkv.mjs",
+    "./betrkv.json": "./betrkv.json"
+  },
+  "files": [
+    "betrkv.mjs",
+    "betrkv.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "keywords": [
+    "betrkv",
+    "betriebskosten",
+    "nebenkosten",
+    "vermieter",
+    "immobilien",
+    "germany",
+    "real-estate"
+  ],
+  "author": "Marvin Mörsberger (MoersbergerIT) <kontakt@moersbergerit.de> (https://www.moersbergerit.de/)",
+  "license": "MIT",
+  "homepage": "https://vermieterheld.moersbergerit.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moersberger-cmd/betrkv-catalog.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moersberger-cmd/betrkv-catalog/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

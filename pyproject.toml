@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "betrkv-catalog"
+version = "1.0.0"
+description = "Machine-readable catalog of all 17 German operating cost categories (§ 2 BetrKV) and non-allocable cost classifier (§ 1 Abs. 2 BetrKV)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Marvin Mörsberger (MoersbergerIT)", email = "kontakt@moersbergerit.de"}
+]
+keywords = ["betrkv", "betriebskosten", "nebenkosten", "vermieter", "immobilien", "germany", "real-estate"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://vermieterheld.moersbergerit.de/"
+"VerwalterHeld" = "https://verwalterheld.moersbergerit.de/"
+"ImmoHeld" = "https://immoheld.moersbergerit.de/"
+"Repository" = "https://github.com/moersberger-cmd/betrkv-catalog"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["betrkv.py", "betrkv.json"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"betrkv.py" = "betrkv.py"
+"betrkv.json" = "betrkv.json"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "betrkv.py",
+  "betrkv.json",
+  "README.md",
+  "LICENSE",
+  "tests/*.py",
+]
